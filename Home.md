@@ -13,3 +13,5 @@
 1. Learn SeaBorn
 
 <img width="516" height="237" alt="image" src="https://github.com/user-attachments/assets/7f10dbf4-e8b3-4da0-b6f2-fb1571aad674" />
+
+<img width="499" height="253" alt="image" src="https://github.com/user-attachments/assets/f71c1e03-2add-4dcf-ae20-f3fd6592a87b" />
