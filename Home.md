@@ -11,3 +11,5 @@
 1. Lean Matplot lib
 
 1. Learn SeaBorn
+
+<img width="516" height="237" alt="image" src="https://github.com/user-attachments/assets/7f10dbf4-e8b3-4da0-b6f2-fb1571aad674" />
