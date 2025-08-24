@@ -92,6 +92,9 @@ first approch is not good. then we are going to use second approch. Hence second
 
 <img width="835" height="465" alt="Screenshot 2025-08-24 at 9 14 52 AM" src="https://github.com/user-attachments/assets/7fa7a9a0-7d28-4506-929d-184bb482970f" />
 
+Here Mileage and age(yrs)
+
+
 
 
 
