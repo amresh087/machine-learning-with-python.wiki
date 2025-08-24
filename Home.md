@@ -77,6 +77,8 @@ shuffle → By default True, meaning data is shuffled before splitting.
 
 # Real Time Example
 
+We have a dataset containing prices of used BMW cars. We are going to analyze this dataset and build a prediction function that can predict a price by taking mileage and age of the car as input. We will use sklearn train_test_split method to split training and testing dataset
+
 suppose you have data set like below
 
 <img width="835" height="465"  alt="Screenshot 2025-08-24 at 8 59 55 AM" src="https://github.com/user-attachments/assets/0ec320ca-432e-4e46-bdfc-fd8e421b45b8" />
