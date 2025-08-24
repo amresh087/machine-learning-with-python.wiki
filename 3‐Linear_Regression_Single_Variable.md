@@ -15,4 +15,13 @@ Now we can think how can plot blue line becuase some points are not place on blu
 
 <img width="700" height="340"  alt="Screenshot 2025-08-24 at 11 54 59 PM" src="https://github.com/user-attachments/assets/8078d474-8c40-4f5c-aeca-f1b8afa9b9dd" />
 
+Now we can know, why we are choosen blue line mean 
+
+<img width="700" height="340" alt="Screenshot 2025-08-24 at 11 58 15 PM" src="https://github.com/user-attachments/assets/23735700-b72e-4a2b-baf8-116694fee491" />
+
+
+In above daigram, we are calculation delta which is error between actual data point and data point which is predicated by our liner equation
+
+then we are square of indivisule then sum of then it will give minmazied line mean minimum close line  
+
 
