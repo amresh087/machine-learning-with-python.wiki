@@ -75,4 +75,11 @@ shuffle → By default True, meaning data is shuffled before splitting.
      print("X_test:", X_test)
      print("y_test:", y_test)
 
+# Real Time Example
+
+suppose you have data set like below
+
+<img width="516" height="237" alt="Screenshot 2025-08-24 at 8 59 55 AM" src="https://github.com/user-attachments/assets/0ec320ca-432e-4e46-bdfc-fd8e421b45b8" />
+
+
 
