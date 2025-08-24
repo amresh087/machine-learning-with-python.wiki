@@ -79,14 +79,16 @@ shuffle → By default True, meaning data is shuffled before splitting.
 
 suppose you have data set like below
 
-<img width="516" height="237" alt="Screenshot 2025-08-24 at 8 59 55 AM" src="https://github.com/user-attachments/assets/0ec320ca-432e-4e46-bdfc-fd8e421b45b8" />
+<img width="595" height="315" alt="Screenshot 2025-08-24 at 8 59 55 AM" src="https://github.com/user-attachments/assets/0ec320ca-432e-4e46-bdfc-fd8e421b45b8" />
 
 Now we have two approch 
 
 1. we can train our model by using full data set
 1. we can divide data into two section taining set and test set
 
-first approch is not good. then we are going to use second approch
+first approch is not good. then we are going to use second approch. Hence second approch we are trained our model on training set data. After that we can test our model on test set data. Mean during the training periord we have not trained our model on test set data. Then we know our model is working fine or not
+
+<img width="595" height="315" alt="Screenshot 2025-08-24 at 9 13 22 AM" src="https://github.com/user-attachments/assets/f7e638bb-e7de-450c-8cac-2cf7ad2045ff" />
 
 
 
