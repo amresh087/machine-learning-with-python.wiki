@@ -11,3 +11,8 @@ In above diagram we can see there is a blue line draw mean. Now we can tell pric
 
 <img width="700" height="340" alt="Screenshot 2025-08-24 at 11 50 33 PM" src="https://github.com/user-attachments/assets/d91af6d6-7d9e-444b-b0a4-4edb1f68da27" />
 
+Now we can think how can plot blue line becuase some points are not place on blue line. So there are no way we can draw line one data point lke below
+
+<img width="700" height="340"  alt="Screenshot 2025-08-24 at 11 54 59 PM" src="https://github.com/user-attachments/assets/8078d474-8c40-4f5c-aeca-f1b8afa9b9dd" />
+
+
