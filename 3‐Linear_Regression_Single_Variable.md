@@ -29,6 +29,8 @@ if we remember our alzebra class during the school days
 
 here m is slope and b is intercept at y point
 
+<img width="700" height="340" alt="Screenshot 2025-08-25 at 12 11 53 AM" src="https://github.com/user-attachments/assets/5b4994a1-a8b7-429f-8d90-0f25333ef89c" />
+
  
 
 
