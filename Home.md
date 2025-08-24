@@ -12,16 +12,16 @@
 
 1. Learn SeaBorn
 
-<img width="516" height="237" alt="image" src="https://github.com/user-attachments/assets/7f10dbf4-e8b3-4da0-b6f2-fb1571aad674" />
+<img width="835" height="465"  alt="image" src="https://github.com/user-attachments/assets/7f10dbf4-e8b3-4da0-b6f2-fb1571aad674" />
 
-<img width="516" height="237" alt="image" src="https://github.com/user-attachments/assets/f71c1e03-2add-4dcf-ae20-f3fd6592a87b" />
+<img width="835" height="465"  alt="image" src="https://github.com/user-attachments/assets/f71c1e03-2add-4dcf-ae20-f3fd6592a87b" />
 
-<img width="516" height="237" alt="image" src="https://github.com/user-attachments/assets/fb945680-4ed6-4a4a-aba8-376dee678033" />
+<img width="835" height="465"  alt="image" src="https://github.com/user-attachments/assets/fb945680-4ed6-4a4a-aba8-376dee678033" />
 
 
-<img width="516" height="237" alt="image" src="https://github.com/user-attachments/assets/5b4a8c82-ce59-42a1-b48c-13b426fb76e0" />
+<img width="835" height="465"  alt="image" src="https://github.com/user-attachments/assets/5b4a8c82-ce59-42a1-b48c-13b426fb76e0" />
 
-<img width="516" height="237" alt="image" src="https://github.com/user-attachments/assets/83efb85e-b2e0-45ef-9dce-03980d5fc9a0" />
+<img width="835" height="465"  alt="image" src="https://github.com/user-attachments/assets/83efb85e-b2e0-45ef-9dce-03980d5fc9a0" />
 
 # What is train_test_split
 
@@ -79,7 +79,7 @@ shuffle → By default True, meaning data is shuffled before splitting.
 
 suppose you have data set like below
 
-<img width="595" height="315" alt="Screenshot 2025-08-24 at 8 59 55 AM" src="https://github.com/user-attachments/assets/0ec320ca-432e-4e46-bdfc-fd8e421b45b8" />
+<img width="835" height="465"  alt="Screenshot 2025-08-24 at 8 59 55 AM" src="https://github.com/user-attachments/assets/0ec320ca-432e-4e46-bdfc-fd8e421b45b8" />
 
 Now we have two approch 
 
