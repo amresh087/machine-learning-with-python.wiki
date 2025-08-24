@@ -86,11 +86,9 @@ Now we have two approch
 1. we can train our model by using full data set
 1. we can divide data into two section taining set and test set
 
-first approch is not good. then we are going to use second approch. Hence second approch we are trained our model on training set data. After that we can test our model on test set data. Mean during the training periord we have not trained our model on test set data. Then we know our model is working fine or not
+first approch is not good. then we are going to use second approch. Hence second approch we are trained our model on training set data. After that we can test our model on test set data. Mean during the training periord we have not trained our model on test set data. Then we know our model is working fine or not.
 
-<img width="595" height="315" alt="Screenshot 2025-08-24 at 9 13 22 AM" src="https://github.com/user-attachments/assets/f7e638bb-e7de-450c-8cac-2cf7ad2045ff" />
-
-
+<img width="835" height="465" alt="Screenshot 2025-08-24 at 9 14 52 AM" src="https://github.com/user-attachments/assets/7fa7a9a0-7d28-4506-929d-184bb482970f" />
 
 
 
