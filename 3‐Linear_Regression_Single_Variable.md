@@ -21,7 +21,12 @@ Now we can know, why we are choosen blue line mean
 
 
 In above daigram, we are calculation delta which is error between actual data point and data point which is predicated by our liner equation
+then we are square of indivisule then sum of then it will give minmazied line mean minimum close line.
 
-then we are square of indivisule then sum of then it will give minmazied line mean minimum close line  
+if we remember our alzebra class during the school days
+
+<img width="700" height="340" alt="Screenshot 2025-08-25 at 12 08 24 AM" src="https://github.com/user-attachments/assets/e2494552-90c6-4871-bfca-a0a443eefdb3" />
+
+ 
 
 
