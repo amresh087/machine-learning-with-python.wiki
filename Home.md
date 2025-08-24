@@ -81,5 +81,16 @@ suppose you have data set like below
 
 <img width="516" height="237" alt="Screenshot 2025-08-24 at 8 59 55 AM" src="https://github.com/user-attachments/assets/0ec320ca-432e-4e46-bdfc-fd8e421b45b8" />
 
+Now we have two approch 
+
+1. we can train our model by using full data set
+1. we can divide data into two section taining set and test set
+
+first approch is not good. then we are going to use second approch
+
+
+
+
+
 
 
