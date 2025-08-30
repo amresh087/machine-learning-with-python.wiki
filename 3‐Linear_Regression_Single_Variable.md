@@ -17,6 +17,10 @@ Now we can think how can plot blue line becuase some points are not place on blu
 
 Now we can know, why we are choosen blue line mean 
 
+<img width="700" height="340" alt="Screenshot 2025-08-30 at 9 45 08 AM" src="https://github.com/user-attachments/assets/3e87e19b-66c7-4eaf-823b-281630b5e12f" />
+
+
+
 <img width="700" height="340" alt="Screenshot 2025-08-24 at 11 58 15 PM" src="https://github.com/user-attachments/assets/23735700-b72e-4a2b-baf8-116694fee491" />
 
 
