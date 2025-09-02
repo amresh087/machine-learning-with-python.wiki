@@ -59,6 +59,8 @@ Now our starting point, we need to find where m(slope) is zero and b(intercept) 
 
 In above daigram, I draw blue line where m and b are zero. If error is close to zero mean line is fit
 
+Every value of m and b. you will find out some cost in plated diagram
+
 
 
 
