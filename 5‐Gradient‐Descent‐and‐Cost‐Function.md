@@ -55,7 +55,7 @@ Now, here we have ploted m,b again the mean square error(mse) or cost function
 Now our starting point, we need to find where m(slope) is zero and b(intercept) is zero
 
 
-<img width="604" height="399" alt="Screenshot 2025-08-30 at 11 29 33 AM" src="https://github.com/user-attachments/assets/8b9e9ce1-3cdf-49a7-9044-c3016875c2f6" />
+
 
 In above daigram, I draw blue line where m and b are zero. If error is close to zero mean line is fit
 
