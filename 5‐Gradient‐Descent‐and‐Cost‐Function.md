@@ -141,3 +141,7 @@ we know our mean function() or cost function
 
 
 Here you have intial value of m and we are subtract learning rate. Here learnnig rate is nothing but steps * slope 
+
+<img width="700" height="350" alt="Screenshot 2025-09-03 at 11 03 41 PM" src="https://github.com/user-attachments/assets/b58a358b-bb7d-4830-a922-ee57a84ce506" />
+
+
