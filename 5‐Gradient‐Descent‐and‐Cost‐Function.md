@@ -132,6 +132,9 @@ Here we can find out partial derivative of b and other we can find out partial d
 
 we know our mean function() or cost function 
 
-<img width="500" height="250" alt="Screenshot 2025-08-30 at 11 08 50 AM" src="https://github.com/user-attachments/assets/3e6e068f-892e-4216-ab32-fc3957464644" />
+<img width="700" height="350" alt="Screenshot 2025-08-30 at 11 08 50 AM" src="https://github.com/user-attachments/assets/3e6e068f-892e-4216-ab32-fc3957464644" />
 
 
+<img width="700" height="350" alt="Screenshot 2025-09-03 at 10 47 17 PM" src="https://github.com/user-attachments/assets/59117e6b-1359-4c22-b84d-e8824e30cb6a" />
+
+<img width="846" height="338" alt="Screenshot 2025-09-03 at 10 54 13 PM" src="https://github.com/user-attachments/assets/0e9c1c6d-71a9-45bf-a666-ce9061e13776" />
