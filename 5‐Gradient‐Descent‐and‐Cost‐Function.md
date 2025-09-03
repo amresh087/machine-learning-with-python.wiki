@@ -104,7 +104,34 @@ Let us look what is derivative
 <img width="700" height="350" alt="Screenshot 2025-09-03 at 10 30 06 AM" src="https://github.com/user-attachments/assets/bcee61f7-c33a-4450-b2c6-9cb565f22f3a" />
 
 
+
 <img width="700" height="350" alt="Screenshot 2025-09-03 at 10 35 12 AM" src="https://github.com/user-attachments/assets/e329cb7e-0038-41cb-8042-931e936e9909" />
 
+## Derivative
 
 <img width="700" height="350" alt="Screenshot 2025-09-03 at 10 38 07 AM" src="https://github.com/user-attachments/assets/69ee38eb-4817-4e13-9a75-6cf67f68b4bd" />
+
+## Partial Derivative
+
+<img width="700" height="350" alt="Screenshot 2025-09-03 at 10 44 34 AM" src="https://github.com/user-attachments/assets/711958d2-d555-4857-867b-6b2235dd9355" />
+
+<img width="700" height="243" alt="Screenshot 2025-09-03 at 10 47 23 AM" src="https://github.com/user-attachments/assets/9f9fe6ae-3599-4ddb-8bb7-1b05c138954b" />
+
+
+<img width="760" height="323" alt="Screenshot 2025-09-03 at 10 48 27 AM" src="https://github.com/user-attachments/assets/e00ed7b2-5c26-4355-8908-1995bb43e511" />
+
+<img width="760" height="350" alt="Screenshot 2025-09-03 at 10 50 48 AM" src="https://github.com/user-attachments/assets/d5766236-86dc-4316-b355-5db437077ad4" />
+
+<img width="760" height="350" alt="Screenshot 2025-09-03 at 10 51 55 AM" src="https://github.com/user-attachments/assets/61f5366f-88fe-47c6-98c2-f1d7ad31fb8c" />
+
+## Now we are going in our problem
+
+<img width="500" height="250" alt="Screenshot 2025-09-03 at 10 56 07 AM" src="https://github.com/user-attachments/assets/9028062f-529c-46db-8b44-d40ea53c3a61" />
+
+Here we can find out partial derivative of b and other we can find out partial derivative of m
+
+we know our mean function() or cost function 
+
+<img width="500" height="250" alt="Screenshot 2025-08-30 at 11 08 50 AM" src="https://github.com/user-attachments/assets/3e6e068f-892e-4216-ab32-fc3957464644" />
+
+
