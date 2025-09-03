@@ -69,13 +69,42 @@ Visualy it is very easy draw. But mathmetically while giving this task to comput
 
 <img width="500" height="250" alt="Screenshot 2025-09-02 at 10 55 58 PM" src="https://github.com/user-attachments/assets/e1c6ada0-2ccb-45ab-a3b2-05fa3547d615" />
 
-Now in above we will take mini step until reach minumal point. So, how can take this step. **One approch let us take fixed size step**.
+Now in above we will take mini step until reach minumal point. So, how can take this step.
+
+ **One approch let us take fixed size step**.
 
 <img width="500" height="250" alt="Screenshot 2025-09-03 at 9 49 50 AM" src="https://github.com/user-attachments/assets/90e19da1-53b6-4bea-b294-7b444b211d41" />
 
 But here problem, we can missed global minimal point. So this approch not going work
 
 
+**Second approch we need calcuale slope and tangent on every point**.
 
 
+<img width="500" height="250" alt="Screenshot 2025-09-03 at 10 02 59 AM" src="https://github.com/user-attachments/assets/e2770b2f-d2a4-4488-93c1-06d9857915ec" />
 
+So here we can see step is slowly slowly less. Here each point of step we are following curvature. So, how can do like this
+
+
+<img width="500" height="250" alt="Screenshot 2025-09-03 at 10 10 54 AM" src="https://github.com/user-attachments/assets/0bd189e9-27bc-4d71-89e7-7d28507eca6a" />
+
+Here you can see every point slope and tangent. Once I know slope then we can know in which direction we need to go
+
+Now we need to use calculus becuase allow to get correct slope
+
+Slope is nothing but derivative of b with respect to cost function
+
+Let us look what is derivative 
+
+<img width="700" height="350" alt="Screenshot 2025-09-03 at 10 20 40 AM" src="https://github.com/user-attachments/assets/84e63fcd-1d72-4a08-84af-6301e56cb2c7" />
+
+
+<img width="700" height="350" alt="Screenshot 2025-09-03 at 10 25 26 AM" src="https://github.com/user-attachments/assets/4d9788ca-769c-4f50-931f-f01fdfc8bab1" />
+
+<img width="700" height="350" alt="Screenshot 2025-09-03 at 10 30 06 AM" src="https://github.com/user-attachments/assets/bcee61f7-c33a-4450-b2c6-9cb565f22f3a" />
+
+
+<img width="700" height="350" alt="Screenshot 2025-09-03 at 10 35 12 AM" src="https://github.com/user-attachments/assets/e329cb7e-0038-41cb-8042-931e936e9909" />
+
+
+<img width="700" height="350" alt="Screenshot 2025-09-03 at 10 38 07 AM" src="https://github.com/user-attachments/assets/69ee38eb-4817-4e13-9a75-6cf67f68b4bd" />
