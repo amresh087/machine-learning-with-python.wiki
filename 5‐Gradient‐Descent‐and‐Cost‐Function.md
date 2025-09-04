@@ -378,6 +378,9 @@ m 2.000000000000001, b 2.9999999999999947, cost 1.0255191767873153e-29 iteration
 m 2.000000000000002, b 2.999999999999995, cost 1.0255191767873153e-29 iteration 9999
 
 
+### Now here we can see cost value is repeating mean when you cost value is repeating then we have reached global minima point
+
+
 
 
 
