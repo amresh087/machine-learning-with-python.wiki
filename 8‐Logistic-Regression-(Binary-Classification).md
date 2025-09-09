@@ -41,4 +41,12 @@ Now question is comming what is this line exactly. It is **sigmoid or logit func
 
 <img width="523" height="317" alt="Screenshot 2025-09-09 at 10 25 19 PM" src="https://github.com/user-attachments/assets/59636ac3-c53b-4bee-bacc-ca67133945ab" />
 
+In above formula we can see 1 is divide by which is slatilly greater then 1. When we have like this suatition output less than 1 
+
+Now sigmoid function convert input into range 0 to 1. Now we can get equation like S shape
+
+
+<img width="700" height="350" alt="Screenshot 2025-09-09 at 11 05 20 PM" src="https://github.com/user-attachments/assets/d2da6858-a829-4e90-bbc1-00f6125030cc" />
+
+
 
