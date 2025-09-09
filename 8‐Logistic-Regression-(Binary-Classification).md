@@ -24,4 +24,18 @@ Now we can draw Linner Regration
 
 Now here we can predict the value if my predicted value is more than 0.5 then we can say customer is likely buy the insurence if predicted value is less than 0.5 then we can say customer is not like to buy the insurence
 
+Suppose our plot like below
+
+<img width="700" height="350" alt="Screenshot 2025-09-09 at 10 48 57 PM" src="https://github.com/user-attachments/assets/18872217-e617-47a9-9f1e-d60bfdcad7ab" />
+
+
+<img width="700" height="350" alt="Screenshot 2025-09-09 at 10 50 28 PM" src="https://github.com/user-attachments/assets/b8e59dca-385a-48a7-a17b-e4261ea8e225" />
+
+Now we can say Liner Regrassion is not fit. Suppose we can draw like below
+
+<img width="700" height="350" alt="Screenshot 2025-09-09 at 10 52 42 PM" src="https://github.com/user-attachments/assets/a33f568b-cd2e-4a29-a160-a33a1817d7fe" />
+
+
+
+
 
