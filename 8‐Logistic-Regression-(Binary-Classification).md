@@ -35,6 +35,8 @@ Now we can say Liner Regrassion is not fit. Suppose we can draw like below
 
 <img width="700" height="350" alt="Screenshot 2025-09-09 at 10 52 42 PM" src="https://github.com/user-attachments/assets/a33f568b-cd2e-4a29-a160-a33a1817d7fe" />
 
+This is much better fit compare to Liner Regrssion. Here when we draw sepration by using 0.5 value. We can clearly say that this model work much better
+
 
 
 
