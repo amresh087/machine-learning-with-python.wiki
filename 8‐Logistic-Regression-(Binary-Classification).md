@@ -37,7 +37,8 @@ Now we can say Liner Regrassion is not fit. Suppose we can draw like below
 
 This is much better fit compare to Liner Regrssion. Here when we draw sepration by using 0.5 value. We can clearly say that this model work much better
 
+Now question is comming what is this line exactly. It is **sigmoid or logit function**
 
-
+<img width="523" height="317" alt="Screenshot 2025-09-09 at 10 25 19 PM" src="https://github.com/user-attachments/assets/59636ac3-c53b-4bee-bacc-ca67133945ab" />
 
 
