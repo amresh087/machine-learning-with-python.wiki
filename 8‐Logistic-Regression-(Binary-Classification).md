@@ -49,4 +49,4 @@ Now sigmoid function convert input into range 0 to 1. Now we can get equation li
 <img width="700" height="350" alt="Screenshot 2025-09-09 at 11 05 20 PM" src="https://github.com/user-attachments/assets/d2da6858-a829-4e90-bbc1-00f6125030cc" />
 
 
-
+https://github.com/amresh087/machine-learning-with-python/blob/main/11-Logistic%20Regression/LogitRegression.ipynb
