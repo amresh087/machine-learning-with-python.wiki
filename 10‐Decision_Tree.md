@@ -30,6 +30,8 @@ we need to find out designation
 
 <img width="822" height="466" alt="Screenshot 2025-09-13 at 12 26 47 PM" src="https://github.com/user-attachments/assets/99465305-4a16-4f81-ae5b-82e687b29549" />
 
+https://github.com/amresh087/machine-learning-with-python/blob/main/13-Decision_Tree/DecisionTree.ipynb
+
 
 
 
