@@ -17,7 +17,19 @@ SO this problem can we resolved by using Decision Tree. For example
 
 we need to find out designation 
 
-<img width="793" height="454" alt="Screenshot 2025-09-13 at 12 14 13 PM" src="https://github.com/user-attachments/assets/2e5d2e79-e831-4bbd-84bd-58b439848d14" />
+<img width="900" height="500" alt="Screenshot 2025-09-13 at 12 14 13 PM" src="https://github.com/user-attachments/assets/2e5d2e79-e831-4bbd-84bd-58b439848d14" />
+
+
+<img width="999" height="479" alt="Screenshot 2025-09-13 at 12 18 17 PM" src="https://github.com/user-attachments/assets/63985c33-9fda-4130-8ab9-6c4aef60b0cf" />
+
+
+<img width="1403" height="675" alt="Screenshot 2025-09-13 at 12 25 08 PM" src="https://github.com/user-attachments/assets/b53add4b-75f5-41d5-86c8-2d115151090c" />
+
+
+
+
+<img width="822" height="466" alt="Screenshot 2025-09-13 at 12 26 47 PM" src="https://github.com/user-attachments/assets/99465305-4a16-4f81-ae5b-82e687b29549" />
+
 
 
 
