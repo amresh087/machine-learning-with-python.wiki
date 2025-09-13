@@ -11,4 +11,13 @@ But if we have complex data like below then it is very complex. You might have d
 <img width="593" height="370" alt="Screenshot 2025-09-13 at 11 54 59 AM" src="https://github.com/user-attachments/assets/4d8f231b-b896-4f36-9235-6f1d1d83e10b" />
 
 
-SO this problem can we resolved by using Decision Tree
+SO this problem can we resolved by using Decision Tree. For example 
+
+<img width="793" height="421" alt="Screenshot 2025-09-13 at 12 11 28 PM" src="https://github.com/user-attachments/assets/095c5dfc-dff7-4429-9552-5e374a881741" />
+
+we need to find out designation 
+
+<img width="793" height="454" alt="Screenshot 2025-09-13 at 12 14 13 PM" src="https://github.com/user-attachments/assets/2e5d2e79-e831-4bbd-84bd-58b439848d14" />
+
+
+
