@@ -20,6 +20,9 @@ But this approch is also not good. Suppose you have 100 question then we are div
 
 Suppose you have trained our model on 70% question. May be in 70% question contains arthmetic and alzebra but in 30% question may be contains calculas
 
+<img width="554" height="280" alt="Screenshot 2025-09-16 at 12 04 36 AM" src="https://github.com/user-attachments/assets/c9d3097a-758d-4893-8952-09c68edcca55" />
+
+
 
 
 
