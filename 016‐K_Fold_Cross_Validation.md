@@ -23,6 +23,7 @@ Suppose you have trained our model on 70% question. May be in 70% question conta
 <img width="554" height="280" alt="Screenshot 2025-09-16 at 12 04 36 AM" src="https://github.com/user-attachments/assets/c9d3097a-758d-4893-8952-09c68edcca55" />
 
 
+<img width="996" height="444" alt="Screenshot 2025-09-16 at 12 08 44 AM" src="https://github.com/user-attachments/assets/0cd08c33-2a73-453c-9fb0-0770a685f80b" />
 
 
 
