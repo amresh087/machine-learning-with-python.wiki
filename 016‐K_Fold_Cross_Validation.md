@@ -25,5 +25,7 @@ Suppose you have trained our model on 70% question. May be in 70% question conta
 
 <img width="700" height="444" alt="Screenshot 2025-09-16 at 12 08 44 AM" src="https://github.com/user-attachments/assets/0cd08c33-2a73-453c-9fb0-0770a685f80b" />
 
+For same example we have 100 questions now we have divide in fold here we have divde 5 Fold
+
 
 
