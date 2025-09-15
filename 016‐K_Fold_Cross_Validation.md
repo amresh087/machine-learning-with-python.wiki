@@ -7,4 +7,19 @@ Now there multiple ways we can use any like below
 <img width="717" height="297" alt="Screenshot 2025-09-15 at 11 35 34 PM" src="https://github.com/user-attachments/assets/c72c6789-d8cf-4f6f-be9d-c550ceb4d008" />
 
 
-For real time example suppose we preparing kids for mathmetic test. Let see we have 100 mathmedical question and you trained this kids on that question. When they went go exam the you are asking same question which we have already trained them 
+# For real time example
+ suppose we preparing kids for mathmetic test. Let see we have 100 mathmedical question and you trained this kids on that question. When they went go exam the you are asking same question which we have already trained them 
+
+Now you trying to mesured kids performance but this is not correct approch. Becuase he has already seen that question during training then he will get 100/100 but there is no point
+
+<img width="611" height="273" alt="Screenshot 2025-09-15 at 11 48 59 PM" src="https://github.com/user-attachments/assets/61dfb469-716d-48b0-95c8-209a052dc59d" />
+
+<img width="673" height="330" alt="Screenshot 2025-09-15 at 11 49 41 PM" src="https://github.com/user-attachments/assets/dabc712a-9bdd-45df-a444-0e1848660cdf" />
+
+But this approch is also not good. Suppose you have 100 question then we are divided into two part 70 and 30. We are going to use 70 for training and 30 use for test
+
+Suppose you have trained our model on 70% question. May be in 70% question contains arthmetic and alzebra but in 30% question may be contains calculas
+
+
+
+
