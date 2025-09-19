@@ -67,6 +67,11 @@ Now most importent point is we need to supply K to our algo but wt is good numbe
 
 <img width="880" height="363" alt="Screenshot 2025-09-19 at 9 16 01 AM" src="https://github.com/user-attachments/assets/d27447d6-f842-4b88-8b0f-1749c05059bc" />
 
+Now just look it our data set
+<img width="623" height="456" alt="Screenshot 2025-09-19 at 9 18 06 AM" src="https://github.com/user-attachments/assets/1c334233-cbb0-4011-9500-dc0beb64c4a6" />
+
+
+
 
 
 
