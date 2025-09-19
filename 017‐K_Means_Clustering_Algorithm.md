@@ -70,8 +70,18 @@ Now most importent point is we need to supply K to our algo but wt is good numbe
 Now just look it our data set
 <img width="623" height="456" alt="Screenshot 2025-09-19 at 9 18 06 AM" src="https://github.com/user-attachments/assets/1c334233-cbb0-4011-9500-dc0beb64c4a6" />
 
+We have started with two cluster
+
+<img width="735" height="476" alt="Screenshot 2025-09-19 at 9 19 49 AM" src="https://github.com/user-attachments/assets/c0ffe0ea-146c-4a5d-9a7b-650df79490a7" />
 
 
+But some one can start four cluster
 
+<img width="666" height="464" alt="Screenshot 2025-09-19 at 9 20 54 AM" src="https://github.com/user-attachments/assets/1efc02f6-87b8-48a3-805a-650b010180cb" />
+
+Thrid persion might be say there are actually 6 cluster
+
+
+<img width="604" height="448" alt="Screenshot 2025-09-19 at 9 22 07 AM" src="https://github.com/user-attachments/assets/8739898f-3f27-4edb-980e-18877c017e6a" />
 
 
