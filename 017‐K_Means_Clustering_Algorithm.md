@@ -84,4 +84,47 @@ Thrid persion might be say there are actually 6 cluster
 
 <img width="604" height="448" alt="Screenshot 2025-09-19 at 9 22 07 AM" src="https://github.com/user-attachments/assets/8739898f-3f27-4edb-980e-18877c017e6a" />
 
+Now, our job is findout best K number. So we can use **Elbo method**
+
+The way that method work, we can start some K. Let us start we k=2 then 
+
+**SSE= Sum of Squared Error**
+
+Wt is mean this. Each of cluster we trying to compute the distance of the individual data points from then centroid you square it then sum it up so for this cluster we got sum of square error one.
+
+<img width="840" height="473" alt="Screenshot 2025-09-20 at 5 11 49 PM" src="https://github.com/user-attachments/assets/cd666868-9289-4e66-8564-d7f47dbec03e" />
+
+Similary ], for second cluster
+
+<img width="690" height="354" alt="Screenshot 2025-09-20 at 5 12 52 PM" src="https://github.com/user-attachments/assets/95c9d009-120d-4252-8676-259ebb7b6807" />
+
+We are doing square becuase we can handle negative value
+
+
+<img width="700" height="364" alt="Screenshot 2025-09-20 at 5 15 34 PM" src="https://github.com/user-attachments/assets/a89cda7d-a625-4826-ba49-6174d593b196" />
+
+If you have the number you can draw plot like this
+
+<img width="974" height="692" alt="Screenshot 2025-09-20 at 5 18 01 PM" src="https://github.com/user-attachments/assets/ec151362-3796-4d89-9ee7-ba66df163bf5" />
+
+Now we can think if we are increase the cluster then error will be decrease. Now some time error become zero. Let us assume we have 11 data points
+
+Now genral guide line we need to find out elbow like below
+
+<img width="794" height="496" alt="Screenshot 2025-09-20 at 5 26 28 PM" src="https://github.com/user-attachments/assets/e88db90f-27ad-466f-a4e1-be957a66b50b" />
+
+Elbow mean hand elbow. Here is 4th elbow point. So we can say 4 cluster are good this data set
+
+
+# Now let us start python coding
+
+We have age and income of diff people. We have no target. Now, by clustering data points in various group we are trying to found out some charactrics of these group. May be the group belong the particular region in us, salary higer or salary lower or may be that group belong to a certain profession where the salary are higher verus less. SO we are trying to identify some charactrics of these group.
+Right now we just name, age, income 
+
+
+
+
+
+
+
 
