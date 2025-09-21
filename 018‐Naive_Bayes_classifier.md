@@ -15,3 +15,20 @@ We know there are four queen card out of 52 card
 Now, we can calculate Probability of Queen
 
 <img width="500" height="250" alt="Screenshot 2025-09-21 at 4 16 54 PM" src="https://github.com/user-attachments/assets/a5ad40bb-b6ee-4bbd-b815-6a32c23da465" />
+
+# The condition Probability
+
+If we know card is picked is diamand then wt is Probability of getting a queen well this is called condition Probability where we know that even A is occured and now you are trying to predict the Probability of B.
+
+<img width="500" height="250" alt="Screenshot 2025-09-21 at 4 23 10 PM" src="https://github.com/user-attachments/assets/4735464e-667b-47fb-b85b-6f7eee50b7f3" /> 
+
+Now we know total diamand cards are 13. Diamand queen this 1. 
+
+<img width="500" height="250" alt="Screenshot 2025-09-21 at 4 32 19 PM" src="https://github.com/user-attachments/assets/0c11f84f-bd55-412c-ae4e-6e6b98256c42" />
+
+<img width="700" height="350" alt="Screenshot 2025-09-21 at 4 34 18 PM" src="https://github.com/user-attachments/assets/109c5ac7-b3ab-4907-8fa1-c43dc98425e6" />
+
+<img width="700" height="350" alt="Screenshot 2025-09-21 at 4 36 30 PM" src="https://github.com/user-attachments/assets/b5115917-5250-42af-8f18-5879cd4a0bac" />
+
+
+<img width="956" height="426" alt="Screenshot 2025-09-21 at 4 39 22 PM" src="https://github.com/user-attachments/assets/c976cfc2-dfdc-4eab-91ec-d7d13c4b3c16" />
