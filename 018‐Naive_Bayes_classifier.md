@@ -3,9 +3,26 @@
 ## Naive Bayes most importence theorams. 
 
 It is very usefull in machine learning. you may have seen it as complicated formula regarding the some ratio of the Probability.
-Naive basically says, once I have many events I do not know how handle them are there naive assumation
+Naive basically says, once I have many events I do not know how handle them are there naive assumations that I can make a them to make math work easy.
 
-Probability of Head and tail
+For Example:
+
+🔍 Titanic
+
+📧 Spam detection
+
+😀 Sentiment analysis (Review Positive/Negative)
+
+🏥 Medical diagnosis 
+
+📊 Text categorization (News  Politics, Sports, doing in classify Tech)
+
+🔍 Document classification (Legal vs Non-legal docs)
+
+
+
+
+### Probability of Head and tail
 
 <img width="500" height="250" alt="Screenshot 2025-09-21 at 4 12 21 PM" src="https://github.com/user-attachments/assets/19620e00-aa3e-470d-aefd-aa1e954e5903" />
 
