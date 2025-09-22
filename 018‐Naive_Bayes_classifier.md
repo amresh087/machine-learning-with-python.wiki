@@ -53,4 +53,16 @@ Now we know total diamand cards are 13. Diamand queen this 1.
 <img width="700" height="350" alt="Screenshot 2025-09-21 at 4 36 30 PM" src="https://github.com/user-attachments/assets/b5115917-5250-42af-8f18-5879cd4a0bac" />
 
 
-<img width="956" height="426" alt="Screenshot 2025-09-21 at 4 39 22 PM" src="https://github.com/user-attachments/assets/c976cfc2-dfdc-4eab-91ec-d7d13c4b3c16" />
+<img width="700" height="350" alt="Screenshot 2025-09-21 at 4 39 22 PM" src="https://github.com/user-attachments/assets/c976cfc2-dfdc-4eab-91ec-d7d13c4b3c16" />
+
+## Let us come on Titanic example
+
+We have data set like below
+
+
+<img width="757" height="228" alt="Screenshot 2025-09-21 at 5 39 00 PM" src="https://github.com/user-attachments/assets/6358e8f9-da7b-4ea0-bcde-c90e7ff92282" />
+
+
+Based on above data we are trying to find out survival rate here we can use Bayes theorem where we are tyring to find Probability of survival based on the feature such as if the person of male the class age cabine fare and the resion is called naive bayers is becuase we make a naive assumstion that the features which is male class age cabins and so on are independence of each other in really some of features might be dependent such as fair is fair cabin are kind of related but we assume for simplicity that are not related. Hence it is called naive bayes and it is simple assumption which is reduce our calculation and make the algorithem simple yet effctive.
+
+
