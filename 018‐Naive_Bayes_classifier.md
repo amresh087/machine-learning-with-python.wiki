@@ -80,7 +80,7 @@ but we assume for simplicity that are not related. Hence it is called naive baye
 
 suppose you are trying to use CountVectorizer mean there are some text you want convert it into number
 
-So now we need to find out unique word then create it as feature or column
+So now we need to find out unique word then create it as feature or column. Here for every sentence one row in below diagram four sentance then 4 rows. Every sentance we are checking every word present or not. If present then 1 if not present then 0
 
 <img width="700" height="350" alt="Screenshot 2025-09-22 at 10 24 57 PM" src="https://github.com/user-attachments/assets/a62a28d3-7d05-4677-bfbf-6eb13cc9b238" />
 
