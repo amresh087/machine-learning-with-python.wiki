@@ -19,6 +19,10 @@ For Example:
 
 🔍 Document classification (Legal vs Non-legal docs)
 
+😀 Face dection
+
+
+
 
 <img width="1001" height="506" alt="Screenshot 2025-09-22 at 9 29 59 PM" src="https://github.com/user-attachments/assets/6a25039c-3abb-4d7f-8173-a16d76380bc3" />
 
