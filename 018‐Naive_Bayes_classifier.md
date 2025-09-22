@@ -76,3 +76,16 @@ such as if the person of male the class age cabine fare and the resion is called
 but we assume for simplicity that are not related. Hence it is called naive bayes and it is simple assumption which is reduce our calculation and make the algorithem simple yet effctive.
 
 
+# CountVectorizer
+
+suppose you are trying to use CountVectorizer mean there are some text you want convert it into number
+
+So now we need to find out unique word then create it as feature or column
+
+<img width="700" height="350" alt="Screenshot 2025-09-22 at 10 24 57 PM" src="https://github.com/user-attachments/assets/a62a28d3-7d05-4677-bfbf-6eb13cc9b238" />
+
+
+
+
+
+
