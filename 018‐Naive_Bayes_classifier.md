@@ -86,6 +86,8 @@ So now we need to find out unique word then create it as feature or column. Here
 
 
 
+<img width="627" height="327" alt="Screenshot 2025-09-22 at 11 20 13 PM" src="https://github.com/user-attachments/assets/f4fff914-d3a9-4407-969b-d8fcc4576720" />
+
 
 
 
