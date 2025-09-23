@@ -15,6 +15,10 @@ Now suppose we are going to use **SVM**
 We can see parameter having multiple parameter values. So, the process of chossing optimum parameter known as hyper tuning 
 
 
+    
+
+
+
 
 
 
