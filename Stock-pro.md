@@ -54,3 +54,11 @@ Deepak Nitrite
 Aarti Industries
 
 PI Industries
+
+
+
+✅ In short:
+
+Remove/Reduce → IOC, BPCL, Vedanta, IEX, FinCables, BHEL, AWL.
+
+Add → HDFC Bank, ICICI Bank, Bajaj Finance, HDFC Life, Tata Power, NTPC, KPIT Tech, L&T, Deepak Nitrite.
