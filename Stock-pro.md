@@ -62,3 +62,15 @@ PI Industries
 Remove/Reduce → IOC, BPCL, Vedanta, IEX, FinCables, BHEL, AWL.
 
 Add → HDFC Bank, ICICI Bank, Bajaj Finance, HDFC Life, Tata Power, NTPC, KPIT Tech, L&T, Deepak Nitrite.
+
+
+
+🟢 Suggested Additions from this List (for Compounding Growth)
+
+PI Industries → Strong specialty chemical leader, consistent earnings.
+
+Dixon Technologies → India’s Foxconn, Make-in-India + PLI theme.
+
+Gabriel India → Optional small allocation (auto ancillary, steady midcap).
+
+Camlin Fine Sciences → Only as a tiny bet (<2%) if you want some high-risk high-reward chemical exposure.
